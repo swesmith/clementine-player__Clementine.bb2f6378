@@ -1,0 +1,3366 @@
+# Clementine.
+# Copyright (C) 2010 David Sansome
+# This file is distributed under the same license as the Clementine package.
+# 
+# Translators:
+# Andi Chandler <andi@gowling.com>, 2015-2017,2019,2021-2023
+# davidsansome <me@davidsansome.com>, 2010
+# Eilidh Martin <maxqueue93+github@gmail.com>, 2017
+# Luke Hollins <luke@farcry.ca>, 2015
+msgid ""
+msgstr ""
+"Project-Id-Version: Clementine Music Player\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2011-04-09 10:24+0000\n"
+"PO-Revision-Date: 2011-10-27 18:53+0000\n"
+"Last-Translator: Andi Chandler <andi@gowling.com>, 2015-2017,2019,2021-2023\n"
+"Language-Team: English (United Kingdom) (http://app.transifex.com/davidsansome/clementine/language/en_GB/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Launchpad (build 13168)\n"
+"X-Launchpad-Export-Date: 2011-06-27 04:53+0000\n"
+
+msgid " kbps"
+msgstr " kbps"
+
+msgid " ms"
+msgstr " ms"
+
+msgid " pt"
+msgstr " pt"
+
+msgid " seconds"
+msgstr " seconds"
+
+msgid " songs"
+msgstr " songs"
+
+#, qt-format
+msgid "%1 albums"
+msgstr "%1 albums"
+
+#, qt-format
+msgid "%1 days"
+msgstr "%1 days"
+
+#, qt-format
+msgid "%1 days ago"
+msgstr "%1 days ago"
+
+#, qt-format
+msgid "%1 playlists (%2)"
+msgstr "%1 playlists (%2)"
+
+#, qt-format
+msgid "%1 selected of"
+msgstr "%1 selected of"
+
+#, qt-format
+msgid "%1 song"
+msgstr "%1 song"
+
+#, qt-format
+msgid "%1 songs"
+msgstr "%1 songs"
+
+#, qt-format
+msgid "%1 songs found"
+msgstr "%1 songs found"
+
+#, qt-format
+msgid "%1 songs found (showing %2)"
+msgstr "%1 songs found (showing %2)"
+
+#, qt-format
+msgid "%1 tracks"
+msgstr "%1 tracks"
+
+#, qt-format
+msgid "%1 transferred"
+msgstr "%1 transferred"
+
+#, qt-format
+msgid "%1: Wiimotedev module"
+msgstr "%1: Wiimotedev module"
+
+#, qt-format
+msgid "%L1 other listeners"
+msgstr "%L1 other listeners"
+
+#, qt-format
+msgid "%L1 total plays"
+msgstr "%L1 total plays"
+
+#, c-format
+msgid "%n failed"
+msgstr "%n failed"
+
+#, c-format
+msgid "%n finished"
+msgstr "%n finished"
+
+#, c-format
+msgid "%n remaining"
+msgstr "%n remaining"
+
+msgid "&Align text"
+msgstr "&Align text"
+
+msgid "&Center"
+msgstr "&Centre"
+
+msgid "&Custom"
+msgstr "&Custom"
+
+msgid "&Help"
+msgstr "Help"
+
+#, qt-format
+msgid "&Hide %1"
+msgstr "&Hide %1"
+
+msgid "&Hide..."
+msgstr "&Hide..."
+
+msgid "&Left"
+msgstr "&Left"
+
+msgid "&None"
+msgstr "&None"
+
+msgid "&Quit"
+msgstr "&Quit"
+
+msgid "&Right"
+msgstr "&Right"
+
+msgid "&Stretch columns to fit window"
+msgstr "&Stretch columns to fit window"
+
+msgid "&Tools"
+msgstr "&Tools"
+
+msgid "(different across multiple songs)"
+msgstr "(different across multiple songs)"
+
+msgid "..."
+msgstr "..."
+
+msgid "...and all the Amarok contributors"
+msgstr "...and all the Amarok contributors"
+
+msgid "0:00:00"
+msgstr "0:00:00"
+
+msgid "1 day"
+msgstr "1 day"
+
+msgid "1 track"
+msgstr "1 track"
+
+msgid "128K MP3"
+msgstr "128K MP3"
+
+msgid "128k MP3"
+msgstr "128k MP3"
+
+msgid "50 random tracks"
+msgstr "50 random tracks"
+
+msgid "<a href=\"http://www.di.fm/premium/\">Upgrade to Premium now</a>"
+msgstr "<a href=\"http://www.di.fm/premium/\">Upgrade to Premium now</a>"
+
+msgid ""
+"<p>Tokens start with %, for example: %artist %album %title </p>\n"
+"\n"
+"<p>If you surround sections of text that contain a token with curly-braces, that section will be hidden if the token is empty.</p>"
+msgstr "<p>Tokens start with %, for example: %artist %album %title </p>\n\n<p>If you surround sections of text that contain a token with curly-braces, that section will be hidden if the token is empty.</p>"
+
+msgid "A Grooveshark Anywhere account is required."
+msgstr "A Grooveshark Anywhere account is required."
+
+msgid "A Spotify Premium account is required."
+msgstr "A Spotify Premium account is required."
+
+msgid ""
+"A smart playlist is a dynamic list of songs that come from your library.  "
+"There are different types of smart playlist that offer different ways of "
+"selecting songs."
+msgstr "A smart playlist is a dynamic list of songs that come from your library. There are different types of smart playlist that offer different ways of selecting songs."
+
+msgid ""
+"A song will be included in the playlist if it matches these conditions."
+msgstr "A song will be included in the playlist if it matches these conditions."
+
+msgid "A-Z"
+msgstr "A-Z"
+
+msgid "AAC"
+msgstr "AAC"
+
+msgid "AAC 128k (Premium only)"
+msgstr "AAC 128k (Premium only)"
+
+msgid "AAC 32k"
+msgstr "AAC 32k"
+
+msgid "AAC 64k (Premium only)"
+msgstr "AAC 64k (Premium only)"
+
+msgid "AIFF"
+msgstr "AIFF"
+
+msgid "ALL GLORY TO THE HYPNOTOAD"
+msgstr "ALL GLORY TO THE HYPNOTOAD"
+
+#, qt-format
+msgid "About %1"
+msgstr "About %1"
+
+msgid "About Clementine..."
+msgstr "About Clementine..."
+
+msgid "About Qt..."
+msgstr "About Qt..."
+
+msgid "Account details"
+msgstr "Account details"
+
+msgid "Account details (Premium)"
+msgstr "Account details (Premium)"
+
+msgid "Action"
+msgstr "Action"
+
+msgid "Active/deactive Wiiremote"
+msgstr "Active/deactive Wiiremote"
+
+msgid "Add Stream"
+msgstr "Add Stream"
+
+msgid "Add a new line if supported by the notification type"
+msgstr "Add a new line if supported by the notification type"
+
+msgid "Add action"
+msgstr "Add action"
+
+msgid "Add and play now"
+msgstr "Add and play now"
+
+msgid "Add another stream..."
+msgstr "Add another stream..."
+
+msgid "Add directory..."
+msgstr "Add directory..."
+
+msgid "Add file..."
+msgstr "Add file..."
+
+msgid "Add files to transcode"
+msgstr "Add files to transcode"
+
+msgid "Add folder"
+msgstr "Add folder"
+
+msgid "Add folder..."
+msgstr "Add folder..."
+
+msgid "Add media"
+msgstr "Add media"
+
+msgid "Add new folder..."
+msgstr "Add new folder..."
+
+msgid "Add search term"
+msgstr "Add search term"
+
+msgid "Add song album tag"
+msgstr "Add song album tag"
+
+msgid "Add song albumartist tag"
+msgstr "Add song albumartist tag"
+
+msgid "Add song artist tag"
+msgstr "Add song artist tag"
+
+msgid "Add song composer tag"
+msgstr "Add song composer tag"
+
+msgid "Add song disc tag"
+msgstr "Add song disc tag"
+
+msgid "Add song genre tag"
+msgstr "Add song genre tag"
+
+msgid "Add song length tag"
+msgstr "Add song length tag"
+
+msgid "Add song play count"
+msgstr "Add song play count"
+
+msgid "Add song skip count"
+msgstr "Add song skip count"
+
+msgid "Add song title tag"
+msgstr "Add song title tag"
+
+msgid "Add song track tag"
+msgstr "Add song track tag"
+
+msgid "Add song year tag"
+msgstr "Add song year tag"
+
+msgid "Add stream..."
+msgstr "Add stream..."
+
+msgid "Add to another playlist"
+msgstr "Add to another playlist"
+
+msgid "Add to playlist"
+msgstr "Add to playlist"
+
+msgid "Add to the queue"
+msgstr "Add to the queue"
+
+msgid "Add wiimotedev action"
+msgstr "Add wiimotedev action"
+
+msgid "Add..."
+msgstr "Add..."
+
+msgid "Added this month"
+msgstr "Added this month"
+
+msgid "Added this week"
+msgstr "Added this week"
+
+msgid "Added this year"
+msgstr "Added this year"
+
+msgid "Added today"
+msgstr "Added today"
+
+msgid "Added within three months"
+msgstr "Added within three months"
+
+msgid "Advanced grouping..."
+msgstr "Advanced grouping..."
+
+msgid "After copying..."
+msgstr "After copying..."
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Album (ideal loudness for all tracks)"
+msgstr "Album (ideal loudness for all tracks)"
+
+msgid "Album artist"
+msgstr "Album artist"
+
+msgid "Album info on jamendo.com..."
+msgstr "Album info on jamendo.com..."
+
+msgid "Albumartist"
+msgstr "Albumartist"
+
+msgid "Albums with covers"
+msgstr "Albums with covers"
+
+msgid "Albums without covers"
+msgstr "Albums without covers"
+
+msgid "All Files (*)"
+msgstr "All Files (*)"
+
+msgid "All Glory to the Hypnotoad!"
+msgstr "All Glory to the Hypnotoad!"
+
+msgid "All albums"
+msgstr "All albums"
+
+msgid "All artists"
+msgstr "All artists"
+
+msgid "All files (*)"
+msgstr "All files (*)"
+
+#, qt-format
+msgid "All playlists (%1)"
+msgstr "All playlists (%1)"
+
+msgid "All the translators"
+msgstr "All the translators"
+
+msgid "All tracks"
+msgstr "All tracks"
+
+msgid "Allow mid/side encoding"
+msgstr "Allow mid/side encoding"
+
+msgid "Alongside the originals"
+msgstr "Alongside the originals"
+
+msgid "Always hide the main window"
+msgstr "Always hide the main window"
+
+msgid "Always show the main window"
+msgstr "Always show the main window"
+
+msgid "Always start playing"
+msgstr "Always start playing"
+
+msgid ""
+"An additional plugin is required to use Spotify in Clementine.  Would you "
+"like to download and install it now?"
+msgstr "An additional plugin is required to use Spotify in Clementine.  Would you like to download and install it now?"
+
+msgid "An error occurred copying the iTunes database from the device"
+msgstr "An error occurred copying the iTunes database from the device"
+
+msgid "An error occurred copying the iTunes database onto the device"
+msgstr "An error occurred copying the iTunes database onto the device"
+
+msgid "An error occurred loading the iTunes database"
+msgstr "An error occurred loading the iTunes database"
+
+#, qt-format
+msgid "An error occurred writing metadata to '%1'"
+msgstr "An error occurred writing metadata to '%1'"
+
+#, qt-format
+msgid "An unknown last.fm error occurred: %1"
+msgstr "An unknown last.fm error occurred: %1"
+
+msgid "And:"
+msgstr "And:"
+
+msgid "Appearance"
+msgstr "Appearance"
+
+msgid "Append files/URLs to the playlist"
+msgstr "Append files/URLs to the playlist"
+
+msgid "Append to current playlist"
+msgstr "Append to current playlist"
+
+msgid "Append to the playlist"
+msgstr "Append to the playlist"
+
+msgid "Apply compression to prevent clipping"
+msgstr "Apply compression to prevent clipping"
+
+#, qt-format
+msgid "Are you sure you want to delete the \"%1\" preset?"
+msgstr "Are you sure you want to delete the \"%1\" preset?"
+
+msgid "Are you sure you want to reset this song's statistics?"
+msgstr "Are you sure you want to reset this song's statistics?"
+
+msgid "Artist"
+msgstr "Artist"
+
+msgid "Artist info"
+msgstr "Artist info"
+
+msgid "Artist radio"
+msgstr "Artist radio"
+
+msgid "Artist tags"
+msgstr "Artist tags"
+
+msgid "Artist's initial"
+msgstr "Artist's initial"
+
+msgid "Audio format"
+msgstr "Audio format"
+
+msgid "Audio type"
+msgstr "Audio type"
+
+msgid "Authenticating..."
+msgstr "Authenticating..."
+
+msgid "Authentication failed"
+msgstr "Authentication failed"
+
+msgid "Authors"
+msgstr "Authors"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Automatic updating"
+msgstr "Automatic updating"
+
+msgid "Automatically open single categories in the library tree"
+msgstr "Automatically open single categories in the library tree"
+
+msgid "Available"
+msgstr "Available"
+
+msgid "Average bitrate"
+msgstr "Average bitrate"
+
+msgid "Average image size"
+msgstr "Average image size"
+
+msgid "BPM"
+msgstr "BPM"
+
+msgid "Background Streams"
+msgstr "Background Streams"
+
+msgid "Background color"
+msgstr "Background colour"
+
+msgid "Background opacity"
+msgstr "Background opacity"
+
+msgid "Ban"
+msgstr "Ban"
+
+msgid "Bar analyzer"
+msgstr "Bar analyzer"
+
+msgid "Basic Blue"
+msgstr "Basic Blue"
+
+msgid "Behavior"
+msgstr "Behaviour"
+
+msgid "Best"
+msgstr "Best"
+
+#, qt-format
+msgid "Biography from %1"
+msgstr "Biography from %1"
+
+msgid "Bit rate"
+msgstr "Bit rate"
+
+msgid "Bitrate"
+msgstr "Bitrate"
+
+msgid "Block analyzer"
+msgstr "Block analyzer"
+
+msgid "Block type"
+msgstr "Block type"
+
+msgid "Bluetooth MAC Address"
+msgstr "Bluetooth MAC Address"
+
+msgid "Body"
+msgstr "Body"
+
+msgid "Boom analyzer"
+msgstr "Boom analyzer"
+
+msgid "Browse..."
+msgstr "Browse…"
+
+msgid "Buffer duration"
+msgstr "Buffer duration"
+
+msgid "Buttons"
+msgstr "Buttons"
+
+msgid "CDDA"
+msgstr "CDDA"
+
+msgid "CUE sheet support"
+msgstr "CUE sheet support"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "Change cover art"
+msgstr "Change cover art"
+
+msgid "Change font size..."
+msgstr "Change font size..."
+
+msgid "Change repeat mode"
+msgstr "Change repeat mode"
+
+msgid "Change shortcut..."
+msgstr "Change shortcut..."
+
+msgid "Change shuffle mode"
+msgstr "Change shuffle mode"
+
+msgid "Change the language"
+msgstr "Change the language"
+
+msgid "Check for updates..."
+msgstr "Check for updates..."
+
+msgid "Choose a name for your smart playlist"
+msgstr "Choose a name for your smart playlist"
+
+msgid "Choose automatically"
+msgstr "Choose automatically"
+
+msgid "Choose color..."
+msgstr "Choose colour..."
+
+msgid "Choose font..."
+msgstr "Choose font..."
+
+msgid "Choose from the list"
+msgstr "Choose from the list"
+
+msgid "Choose how the playlist is sorted and how many songs it will contain."
+msgstr "Choose how the playlist is sorted and how many songs it will contain."
+
+msgid "Choose manual cover"
+msgstr "Choose manual cover"
+
+msgid ""
+"Choose the websites you want Clementine to use when searching for lyrics."
+msgstr "Choose the websites you want Clementine to use when searching for lyrics."
+
+msgid "Classical"
+msgstr "Classical"
+
+msgid "Clear"
+msgstr "Clear"
+
+msgid "Clear playlist"
+msgstr "Clear playlist"
+
+msgid "Clementine"
+msgstr "Clementine"
+
+msgid "Clementine Error"
+msgstr "Clementine Error"
+
+msgid "Clementine Orange"
+msgstr "Clementine Orange"
+
+msgid "Clementine Visualization"
+msgstr "Clementine Visualisation"
+
+msgid ""
+"Clementine can automatically convert the music you copy to this device into "
+"a format that it can play."
+msgstr "Clementine can automatically convert the music you copy to this device into a format that it can play."
+
+msgid ""
+"Clementine can be controlled remotely by an Android phone.  To enable this "
+"feature log in with the same Google account that is configured on your "
+"phone."
+msgstr "Clementine can be controlled remotely by an Android phone.  To enable this feature log in with the same Google account that is configured on your phone."
+
+msgid "Clementine can show a message when the track changes."
+msgstr "Clementine can show a message when the track changes."
+
+msgid ""
+"Clementine could not load any projectM visualisations.  Check that you have "
+"installed Clementine properly."
+msgstr "Clementine could not load any projectM visualisations.  Check that you have installed Clementine properly."
+
+msgid ""
+"Clementine couldn't fetch your subscription status since there are problems "
+"with your connection. Played tracks will be cached and sent later to "
+"Last.fm."
+msgstr "Clementine couldn't fetch your subscription status since there are problems with your connection. Played tracks will be cached and sent later to Last.fm."
+
+msgid "Clementine image viewer"
+msgstr "Clementine image viewer"
+
+msgid "Clementine was unable to find results for this file"
+msgstr "Clementine was unable to find results for this file"
+
+msgid "Click here to add some music"
+msgstr "Click here to add some music"
+
+msgid "Click to toggle between remaining time and total time"
+msgstr "Click to toggle between remaining time and total time"
+
+msgid "Close"
+msgstr "Close"
+
+msgid "Close visualization"
+msgstr "Close visualisation"
+
+msgid "Closing this window will cancel the download."
+msgstr "Closing this window will cancel the download."
+
+msgid "Closing this window will stop searching for album covers."
+msgstr "Closing this window will stop searching for album covers."
+
+msgid "Club"
+msgstr "Club"
+
+msgid "Color"
+msgstr "Colour"
+
+msgid "Comma separated list of class:level, level is 0-3"
+msgstr "Comma separated list of class:level, level is 0-3"
+
+msgid "Comment"
+msgstr "Comment"
+
+msgid "Complete tags automatically"
+msgstr "Complete tags automatically"
+
+msgid "Complete tags automatically..."
+msgstr "Complete tags automatically..."
+
+msgid "Composer"
+msgstr "Composer"
+
+msgid "Configure Grooveshark..."
+msgstr "Configure Grooveshark..."
+
+msgid "Configure Last.fm..."
+msgstr "Configure Last.fm..."
+
+msgid "Configure Magnatune..."
+msgstr "Configure Magnatune..."
+
+msgid "Configure Shortcuts"
+msgstr "Configure Shortcuts"
+
+msgid "Configure Spotify..."
+msgstr "Configure Spotify..."
+
+msgid "Configure library..."
+msgstr "Configure library..."
+
+msgid "Configure..."
+msgstr "Configure..."
+
+msgid "Connect Wii Remotes using active/deactive action"
+msgstr "Connect Wii Remotes using activate/deactivate action"
+
+msgid "Connect device"
+msgstr "Connect device"
+
+msgid "Connecting to Spotify"
+msgstr "Connecting to Spotify"
+
+msgid "Constant bitrate"
+msgstr "Constant bitrate"
+
+msgid "Convert all music"
+msgstr "Convert all music"
+
+msgid "Convert any music that the device can't play"
+msgstr "Convert any music that the device can't play"
+
+msgid "Copy to device..."
+msgstr "Copy to device..."
+
+msgid "Copy to library..."
+msgstr "Copy to library..."
+
+msgid "Copying iPod database"
+msgstr "Copying iPod database"
+
+#, qt-format
+msgid ""
+"Could not create the GStreamer element \"%1\" - make sure you have all the "
+"required GStreamer plugins installed"
+msgstr "Could not create the GStreamer element \"%1\" - make sure you have all the required GStreamer plugins installed"
+
+#, qt-format
+msgid ""
+"Couldn't find a muxer for %1, check you have the correct GStreamer plugins "
+"installed"
+msgstr "Couldn't find a muxer for %1, check you have the correct GStreamer plugins installed"
+
+#, qt-format
+msgid ""
+"Couldn't find an encoder for %1, check you have the correct GStreamer "
+"plugins installed"
+msgstr "Couldn't find an encoder for %1, check you have the correct GStreamer plugins installed"
+
+msgid "Couldn't load the last.fm radio station"
+msgstr "Couldn't load the last.fm radio station"
+
+#, qt-format
+msgid "Couldn't open output file %1"
+msgstr "Couldn't open output file %1"
+
+msgid "Cover Manager"
+msgstr "Cover Manager"
+
+msgid "Cover art from embedded image"
+msgstr "Cover art from embedded image"
+
+#, qt-format
+msgid "Cover art loaded automatically from %1"
+msgstr "Cover art loaded automatically from %1"
+
+msgid "Cover art manually unset"
+msgstr "Cover art manually unset"
+
+msgid "Cover art not set"
+msgstr "Cover art not set"
+
+#, qt-format
+msgid "Cover art set from %1"
+msgstr "Cover art set from %1"
+
+#, qt-format
+msgid "Covers from %1"
+msgstr "Covers from %1"
+
+msgid "Cross-fade when changing tracks automatically"
+msgstr "Cross-fade when changing tracks automatically"
+
+msgid "Cross-fade when changing tracks manually"
+msgstr "Cross-fade when changing tracks manually"
+
+msgid "Ctrl+Alt+V"
+msgstr "Ctrl+Alt+V"
+
+msgid "Ctrl+B"
+msgstr "Ctrl+B"
+
+msgid "Ctrl+Down"
+msgstr "Ctrl+Down"
+
+msgid "Ctrl+E"
+msgstr "Ctrl+E"
+
+msgid "Ctrl+H"
+msgstr "Ctrl+H"
+
+msgid "Ctrl+J"
+msgstr "Ctrl+J"
+
+msgid "Ctrl+K"
+msgstr "Ctrl+K"
+
+msgid "Ctrl+L"
+msgstr "Ctrl+L"
+
+msgid "Ctrl+M"
+msgstr "Ctrl+M"
+
+msgid "Ctrl+N"
+msgstr "Ctrl+N"
+
+msgid "Ctrl+O"
+msgstr "Ctrl+O"
+
+msgid "Ctrl+P"
+msgstr "Ctrl+P"
+
+msgid "Ctrl+Q"
+msgstr "Ctrl+Q"
+
+msgid "Ctrl+S"
+msgstr "Ctrl+S"
+
+msgid "Ctrl+Shift+A"
+msgstr "Ctrl+Shift+A"
+
+msgid "Ctrl+Shift+O"
+msgstr "Ctrl+Shift+O"
+
+msgid "Ctrl+T"
+msgstr "Ctrl+T"
+
+msgid "Ctrl+Up"
+msgstr "Ctrl+Up"
+
+msgid "Custom"
+msgstr "Custom"
+
+msgid "Custom message settings"
+msgstr "Custom message settings"
+
+msgid "Custom radio"
+msgstr "Custom radio"
+
+msgid "Custom..."
+msgstr "Custom..."
+
+msgid "DBus path"
+msgstr "DBus path"
+
+msgid "Dance"
+msgstr "Dance"
+
+msgid "Date created"
+msgstr "Date created"
+
+msgid "Date modified"
+msgstr "Date modified"
+
+msgid "Days"
+msgstr "Days"
+
+msgid "De&fault"
+msgstr "De&fault"
+
+msgid "Decrease the volume by 4%"
+msgstr "Decrease the volume by 4%"
+
+msgid "Decrease volume"
+msgstr "Decrease volume"
+
+msgid "Defaults"
+msgstr "Defaults"
+
+msgid "Delay between visualizations"
+msgstr "Delay between visualisations"
+
+msgid "Delete files"
+msgstr "Delete files"
+
+msgid "Delete from device..."
+msgstr "Delete from device..."
+
+msgid "Delete from disk..."
+msgstr "Delete from disk..."
+
+msgid "Delete preset"
+msgstr "Delete preset"
+
+msgid "Delete smart playlist"
+msgstr "Delete smart playlist"
+
+msgid "Delete the original files"
+msgstr "Delete the original files"
+
+msgid "Deleting files"
+msgstr "Deleting files"
+
+msgid "Dequeue selected tracks"
+msgstr "Dequeue selected tracks"
+
+msgid "Dequeue track"
+msgstr "Dequeue track"
+
+msgid "Destination"
+msgstr "Destination"
+
+msgid "Details..."
+msgstr "Details..."
+
+msgid "Device"
+msgstr "Device"
+
+msgid "Device Properties"
+msgstr "Device Properties"
+
+msgid "Device name"
+msgstr "Device name"
+
+msgid "Device properties..."
+msgstr "Device properties..."
+
+msgid "Devices"
+msgstr "Devices"
+
+msgid "Dialog"
+msgstr "Dialog"
+
+msgid "Did you mean"
+msgstr "Did you mean"
+
+msgid "Digitally Imported"
+msgstr "Digitally Imported"
+
+msgid "Digitally Imported password"
+msgstr "Digitally Imported password"
+
+msgid "Digitally Imported username"
+msgstr "Digitally Imported username"
+
+msgid "Direct internet connection"
+msgstr "Direct internet connection"
+
+msgid "Directory"
+msgstr "Directory"
+
+msgid "Disable duration"
+msgstr "Disable duration"
+
+msgid "Disabled"
+msgstr "Disabled"
+
+msgid "Disc"
+msgstr "Disc"
+
+msgid "Discontinuous transmission"
+msgstr "Discontinuous transmission"
+
+msgid "Display options"
+msgstr "Display options"
+
+msgid "Display the global search popup"
+msgstr "Display the global search popup"
+
+msgid "Display the on-screen-display"
+msgstr "Display the on-screen-display"
+
+msgid "Do a full library rescan"
+msgstr "Do a full library rescan"
+
+msgid "Do not convert any music"
+msgstr "Do not convert any music"
+
+msgid "Don't repeat"
+msgstr "Don't repeat"
+
+msgid "Don't show in various artists"
+msgstr "Don't show in various artists"
+
+msgid "Don't shuffle"
+msgstr "Don't shuffle"
+
+msgid "Don't stop!"
+msgstr "Don't stop!"
+
+msgid "Double click to open"
+msgstr "Double click to open"
+
+msgid "Double clicking a song will..."
+msgstr "Double clicking a song will..."
+
+msgid "Download directory"
+msgstr "Download directory"
+
+msgid "Download membership"
+msgstr "Download membership"
+
+msgid "Download this album"
+msgstr "Download this album"
+
+msgid "Download this album..."
+msgstr "Download this album..."
+
+msgid "Download..."
+msgstr "Download..."
+
+msgid "Downloading Icecast directory"
+msgstr "Downloading Icecast directory"
+
+msgid "Downloading Jamendo catalogue"
+msgstr "Downloading Jamendo catalogue"
+
+msgid "Downloading Magnatune catalogue"
+msgstr "Downloading Magnatune catalogue"
+
+msgid "Downloading Spotify plugin"
+msgstr "Downloading Spotify plugin"
+
+msgid "Downloading metadata"
+msgstr "Downloading metadata"
+
+msgid "Drag to reposition"
+msgstr "Drag to reposition"
+
+msgid "Drive letter"
+msgstr "Drive letter"
+
+msgid "Dynamic mode is on"
+msgstr "Dynamic mode is on"
+
+msgid "Dynamic random mix"
+msgstr "Dynamic random mix"
+
+msgid "Edit smart playlist..."
+msgstr "Edit smart playlist..."
+
+#, qt-format
+msgid "Edit tag \"%1\"..."
+msgstr "Edit tag \"%1\"..."
+
+msgid "Edit tag..."
+msgstr "Edit tag..."
+
+msgid "Edit tags"
+msgstr "Edit tags"
+
+msgid "Edit track information"
+msgstr "Edit track information"
+
+msgid "Edit track information..."
+msgstr "Edit track information..."
+
+msgid "Edit tracks information..."
+msgstr "Edit track information..."
+
+msgid "Edit..."
+msgstr "Edit..."
+
+msgid "Enable Wii Remote support"
+msgstr "Enable Wii Remote support"
+
+msgid "Enable equalizer"
+msgstr "Enable equalizer"
+
+msgid "Enable playlist background image"
+msgstr "Enable playlist background image"
+
+msgid "Enable shortcuts only when Clementine is focused"
+msgstr "Enable shortcuts only when Clementine is focused"
+
+msgid "Enable/disable Last.fm scrobbling"
+msgstr "Enable/disable Last.fm scrobbling"
+
+msgid "Encoding complexity"
+msgstr "Encoding complexity"
+
+msgid "Encoding engine quality"
+msgstr "Encoding engine quality"
+
+msgid "Encoding mode"
+msgstr "Encoding mode"
+
+msgid "Enter a URL to download a cover from the Internet:"
+msgstr "Enter a URL to download a cover from the Internet:"
+
+msgid "Enter a new name for this playlist"
+msgstr "Enter a new name for this playlist"
+
+msgid ""
+"Enter an <b>artist</b> or <b>tag</b> to start listening to Last.fm radio."
+msgstr "Enter an <b>artist</b> or <b>tag</b> to start listening to Last.fm radio."
+
+msgid "Enter search terms here"
+msgstr "Enter search terms here"
+
+msgid "Enter the URL of an internet radio stream:"
+msgstr "Enter the URL of an internet radio stream:"
+
+msgid "Entire collection"
+msgstr "Entire collection"
+
+msgid "Equalizer"
+msgstr "Equalizer"
+
+msgid "Equivalent to --log-levels *:1"
+msgstr "Equivalent to --log-levels *:1"
+
+msgid "Equivalent to --log-levels *:3"
+msgstr "Equivalent to --log-levels *:3"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Error connecting MTP device"
+msgstr "Error connecting MTP device"
+
+msgid "Error copying songs"
+msgstr "Error copying songs"
+
+msgid "Error deleting songs"
+msgstr "Error deleting songs"
+
+msgid "Error downloading Spotify plugin"
+msgstr "Error downloading Spotify plugin"
+
+#, qt-format
+msgid "Error loading %1"
+msgstr "Error loading %1"
+
+msgid "Error loading di.fm playlist"
+msgstr "Error loading di.fm playlist"
+
+#, qt-format
+msgid "Error processing %1: %2"
+msgstr "Error processing %1: %2"
+
+msgid "Error while loading audio CD"
+msgstr "Error while loading audio CD"
+
+msgid "Ever played"
+msgstr "Ever played"
+
+msgid "Except between tracks on the same album or in the same CUE sheet"
+msgstr "Except between tracks on the same album or in the same CUE sheet"
+
+msgid "&Extras"
+msgstr "&Extras"
+
+msgid "F1"
+msgstr "F1"
+
+msgid "F2"
+msgstr "F2"
+
+msgid "F5"
+msgstr "F5"
+
+msgid "F6"
+msgstr "F6"
+
+msgid "F7"
+msgstr "F7"
+
+msgid "F8"
+msgstr "F8"
+
+msgid "FLAC"
+msgstr "FLAC"
+
+msgid "Fade out when stopping a track"
+msgstr "Fade out when stopping a track"
+
+msgid "Fading"
+msgstr "Fading"
+
+msgid "Fading duration"
+msgstr "Fading duration"
+
+msgid "Fast"
+msgstr "Fast"
+
+msgid "Favourite tracks"
+msgstr "Favourite tracks"
+
+msgid "Fetch Missing Covers"
+msgstr "Fetch Missing Covers"
+
+msgid "Fetch automatically"
+msgstr "Fetch automatically"
+
+msgid "Fetch completed"
+msgstr "Fetch completed"
+
+msgid "Fetching cover error"
+msgstr "Fetching cover error"
+
+msgid "File extension"
+msgstr "File extension"
+
+msgid "File formats"
+msgstr "File formats"
+
+msgid "File name"
+msgstr "File name"
+
+msgid "File name (without path)"
+msgstr "File name (without path)"
+
+msgid "File size"
+msgstr "File size"
+
+msgid "File type"
+msgstr "File type"
+
+msgid "Filename"
+msgstr "Filename"
+
+msgid "Files"
+msgstr "Files"
+
+msgid "Files to transcode"
+msgstr "Files to transcode"
+
+msgid "Filesystem name"
+msgstr "Filesystem name"
+
+msgid "Filesystem serial number"
+msgstr "Filesystem serial number"
+
+msgid "Filesystem type"
+msgstr "Filesystem type"
+
+msgid "Find songs in your library that match the criteria you specify."
+msgstr "Find songs in your library that match the criteria you specify."
+
+msgid "Fingerprinting song"
+msgstr "Fingerprinting song"
+
+msgid "Finish"
+msgstr "Finish"
+
+msgid "First level"
+msgstr "First level"
+
+msgid "Flac"
+msgstr "Flac"
+
+msgid "Font size"
+msgstr "Font size"
+
+msgid "For licensing reasons Spotify support is in a separate plugin."
+msgstr "For licensing reasons Spotify support is in a separate plugin."
+
+msgid "Force mono encoding"
+msgstr "Force mono encoding"
+
+msgid "Forget device"
+msgstr "Forget device"
+
+msgid ""
+"Forgetting a device will remove it from this list and Clementine will have "
+"to rescan all the songs again next time you connect it."
+msgstr "Forgetting a device will remove it from this list and Clementine will have to rescan all the songs again next time you connect it."
+
+msgid "Form"
+msgstr "Form"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "Framerate"
+msgstr "Framerate"
+
+msgid "Frames per buffer"
+msgstr "Frames per buffer"
+
+msgid "Friends"
+msgstr "Friends"
+
+msgid "Full Bass"
+msgstr "Full Bass"
+
+msgid "Full Bass + Treble"
+msgstr "Full Bass + Treble"
+
+msgid "Full Treble"
+msgstr "Full Treble"
+
+msgid "GStreamer audio engine"
+msgstr "GStreamer audio engine"
+
+msgid "General settings"
+msgstr "General settings"
+
+msgid "Genre"
+msgstr "Genre"
+
+msgid "Getting channels"
+msgstr "Getting channels"
+
+msgid "Getting streams"
+msgstr "Getting streams"
+
+msgid "Give it a name:"
+msgstr "Give it a name:"
+
+msgid "Global search"
+msgstr "Global search"
+
+msgid "Go to next playlist tab"
+msgstr "Go to next playlist tab"
+
+msgid "Go to previous playlist tab"
+msgstr "Go to previous playlist tab"
+
+msgid "Google password"
+msgstr "Google password"
+
+msgid "Google username"
+msgstr "Google username"
+
+#, qt-format
+msgid "Got %1 covers out of %2 (%3 failed)"
+msgstr "Got %1 covers out of %2 (%3 failed)"
+
+msgid "Grey out non existent songs in my playlists"
+msgstr "Grey out nonexistent songs in my playlists"
+
+msgid "Grooveshark"
+msgstr "Grooveshark"
+
+msgid "Grooveshark login error"
+msgstr "Grooveshark login error"
+
+msgid "Group Library by..."
+msgstr "Group Library by..."
+
+msgid "Group by"
+msgstr "Group by"
+
+msgid "Group by Album"
+msgstr "Group by Album"
+
+msgid "Group by Artist"
+msgstr "Group by Artist"
+
+msgid "Group by Artist/Album"
+msgstr "Group by Artist/Album"
+
+msgid "Group by Artist/Year - Album"
+msgstr "Group by Artist/Year - Album"
+
+msgid "Group by Genre/Album"
+msgstr "Group by Genre/Album"
+
+msgid "Group by Genre/Artist/Album"
+msgstr "Group by Genre/Artist/Album"
+
+msgid "HTTP proxy"
+msgstr "HTTP proxy"
+
+msgid "Hardware information"
+msgstr "Hardware information"
+
+msgid "Hardware information is only available while the device is connected."
+msgstr "Hardware information is only available while the device is connected."
+
+msgid "High"
+msgstr "High"
+
+#, qt-format
+msgid "High (%1 fps)"
+msgstr "High (%1 fps)"
+
+msgid "High (1024x1024)"
+msgstr "High (1024x1024)"
+
+msgid "High (35 fps)"
+msgstr "High (35 fps)"
+
+msgid "Hours"
+msgstr "Hours"
+
+msgid "Hypnotoad"
+msgstr "Hypnotoad"
+
+msgid "I don't have a Magnatune account"
+msgstr "I don't have a Magnatune account"
+
+msgid "Icon"
+msgstr "Icon"
+
+msgid "Icons on top"
+msgstr "Icons on top"
+
+msgid "Identifying song"
+msgstr "Identifying song"
+
+msgid ""
+"If you continue, this device will work slowly and songs copied to it may not"
+" work."
+msgstr "If you continue, this device will work slowly and songs copied to it may not work."
+
+msgid ""
+"If you use the remote on more than one computer, this name will help you "
+"choose which one to connect to on your phone."
+msgstr "If you use the remote on more than one computer, this name will help you choose which one to connect to on your phone."
+
+msgid "Ignore \"The\" in artist names"
+msgstr "Ignore \"The\" in artist names"
+
+msgid "Images (*.png *.jpg *.jpeg *.bmp *.gif *.xpm *.pbm *.pgm *.ppm *.xbm)"
+msgstr "Images (*.png *.jpg *.jpeg *.bmp *.gif *.xpm *.pbm *.pgm *.ppm *.xbm)"
+
+msgid "Images (*.png *.jpg *.jpeg *.bmp *.xpm *.pbm *.ppm *.xbm)"
+msgstr "Images (*.png *.jpg *.jpeg *.bmp *.xpm *.pbm *.ppm *.xbm)"
+
+msgid ""
+"In dynamic mode new tracks will be chosen and added to the playlist every "
+"time a song finishes."
+msgstr "In dynamic mode new tracks will be chosen and added to the playlist every time a song finishes."
+
+msgid "Inbox"
+msgstr "Inbox"
+
+msgid "Include album art in the notification"
+msgstr "Include album art in the notification"
+
+msgid "Include all songs"
+msgstr "Include all songs"
+
+msgid "Increase the volume by 4%"
+msgstr "Increase the volume by 4%"
+
+msgid "Increase volume"
+msgstr "Increase volume"
+
+msgid "Information"
+msgstr "Information"
+
+msgid "Insert..."
+msgstr "Insert..."
+
+msgid "Installed"
+msgstr "Installed"
+
+msgid "Internet"
+msgstr "Internet"
+
+msgid "Invalid API key"
+msgstr "Invalid API key"
+
+msgid "Invalid SKY.fm username or password"
+msgstr "Invalid SKY.fm username or password"
+
+msgid "Invalid di.fm username or password"
+msgstr "Invalid di.fm username or password"
+
+msgid "Invalid format"
+msgstr "Invalid format"
+
+msgid "Invalid method"
+msgstr "Invalid method"
+
+msgid "Invalid parameters"
+msgstr "Invalid parameters"
+
+msgid "Invalid resource specified"
+msgstr "Invalid resource specified"
+
+msgid "Invalid service"
+msgstr "Invalid service"
+
+msgid "Invalid session key"
+msgstr "Invalid session key"
+
+msgid "Invalid username and/or password"
+msgstr "Invalid username and/or password"
+
+msgid "Jamendo"
+msgstr "Jamendo"
+
+msgid "Jamendo Most Listened Tracks"
+msgstr "Jamendo Most Listened Tracks"
+
+msgid "Jamendo Top Tracks"
+msgstr "Jamendo Top Tracks"
+
+msgid "Jamendo Top Tracks of the Month"
+msgstr "Jamendo Top Tracks of the Month"
+
+msgid "Jamendo Top Tracks of the Week"
+msgstr "Jamendo Top Tracks of the Week"
+
+msgid "Jamendo database"
+msgstr "Jamendo database"
+
+msgid "Jump to the currently playing track"
+msgstr "Jump to the currently playing track"
+
+#, qt-format
+msgid "Keep buttons for %1 second..."
+msgstr "Keep buttons for %1 second..."
+
+#, qt-format
+msgid "Keep buttons for %1 seconds..."
+msgstr "Keep buttons for %1 seconds..."
+
+msgid "Keep running in the background when the window is closed"
+msgstr "Keep running in the background when the window is closed"
+
+msgid "Keep the original files"
+msgstr "Keep the original files"
+
+msgid "Kittens"
+msgstr "Kittens"
+
+msgid "Language"
+msgstr "Language"
+
+msgid "Laptop/Headphones"
+msgstr "Laptop/Headphones"
+
+msgid "Large Hall"
+msgstr "Large Hall"
+
+msgid "Large album cover"
+msgstr "Large album cover"
+
+msgid "Large sidebar"
+msgstr "Large sidebar"
+
+msgid "Last played"
+msgstr "Last played"
+
+msgid "Last.fm"
+msgstr "Last.fm"
+
+#, qt-format
+msgid "Last.fm Custom Radio: %1"
+msgstr "Last.fm Custom Radio: %1"
+
+#, qt-format
+msgid "Last.fm Library - %1"
+msgstr "Last.fm Library - %1"
+
+#, qt-format
+msgid "Last.fm Mix Radio - %1"
+msgstr "Last.fm Mix Radio - %1"
+
+#, qt-format
+msgid "Last.fm Neighbor Radio - %1"
+msgstr "Last.fm Neighbor Radio - %1"
+
+#, qt-format
+msgid "Last.fm Radio Station - %1"
+msgstr "Last.fm Radio Station - %1"
+
+#, qt-format
+msgid "Last.fm Similar Artists to %1"
+msgstr "Last.fm Similar Artists to %1"
+
+#, qt-format
+msgid "Last.fm Tag Radio: %1"
+msgstr "Last.fm Tag Radio: %1"
+
+msgid "Last.fm is currently busy, please try again in a few minutes"
+msgstr "Last.fm is currently busy, please try again in a few minutes"
+
+msgid "Last.fm password"
+msgstr "Last.fm password"
+
+msgid "Last.fm play counts"
+msgstr "Last.fm play counts"
+
+msgid "Last.fm tags"
+msgstr "Last.fm tags"
+
+msgid "Last.fm username"
+msgstr "Last.fm username"
+
+msgid "Last.fm wiki"
+msgstr "Last.fm wiki"
+
+msgid "Least favourite tracks"
+msgstr "Least favourite tracks"
+
+msgid "Leave blank for the default.  Examples: \"/dev/dsp\", \"front\", etc."
+msgstr "Leave blank for the default.  Examples: \"/dev/dsp\", \"front\", etc."
+
+msgid "Length"
+msgstr "Length"
+
+msgid "Library"
+msgstr "Library"
+
+msgid "Library advanced grouping"
+msgstr "Library advanced grouping"
+
+msgid "Library rescan notice"
+msgstr "Library rescan notice"
+
+msgid "Library search"
+msgstr "Library search"
+
+msgid "Limits"
+msgstr "Limits"
+
+msgid "Live"
+msgstr "Live"
+
+msgid "Load"
+msgstr "Load"
+
+msgid "Load cover from URL"
+msgstr "Load cover from URL"
+
+msgid "Load cover from URL..."
+msgstr "Load cover from URL..."
+
+msgid "Load cover from disk..."
+msgstr "Load cover from disk..."
+
+msgid "Load playlist"
+msgstr "Load playlist"
+
+msgid "Load playlist..."
+msgstr "Load playlist..."
+
+msgid "Loading Last.fm radio"
+msgstr "Loading Last.fm radio"
+
+msgid "Loading MTP device"
+msgstr "Loading MTP device"
+
+msgid "Loading Windows Media device"
+msgstr "Loading Windows Media device"
+
+msgid "Loading iPod database"
+msgstr "Loading iPod database"
+
+msgid "Loading smart playlist"
+msgstr "Loading smart playlist"
+
+msgid "Loading songs"
+msgstr "Loading songs"
+
+msgid "Loading stream"
+msgstr "Loading stream"
+
+msgid "Loading tracks"
+msgstr "Loading tracks"
+
+msgid "Loading tracks info"
+msgstr "Loading tracks info"
+
+msgid "Loading..."
+msgstr "Loading..."
+
+msgid "Loads files/URLs, replacing current playlist"
+msgstr "Loads files/URLs, replacing current playlist"
+
+msgid "Login"
+msgstr "Login"
+
+msgid "Long term prediction profile (LTP)"
+msgstr "Long term prediction profile (LTP)"
+
+msgid "Love"
+msgstr "Love"
+
+#, qt-format
+msgid "Low (%1 fps)"
+msgstr "Low (%1 fps)"
+
+msgid "Low (15 fps)"
+msgstr "Low (15 fps)"
+
+msgid "Low (256x256)"
+msgstr "Low (256x256)"
+
+msgid "Low complexity profile (LC)"
+msgstr "Low complexity profile (LC)"
+
+msgid "Lyrics"
+msgstr "Lyrics"
+
+#, qt-format
+msgid "Lyrics from %1"
+msgstr "Lyrics from %1"
+
+msgid "MP3"
+msgstr "MP3"
+
+msgid "MP3 256k (Premium only)"
+msgstr "MP3 256k (Premium only)"
+
+msgid "MP3 96k"
+msgstr "MP3 96k"
+
+msgid "MP4 AAC"
+msgstr "MP4 AAC"
+
+msgid "MPC"
+msgstr "MPC"
+
+msgid "Magnatune"
+msgstr "Magnatune"
+
+msgid "Magnatune Download"
+msgstr "Magnatune Download"
+
+msgid "Magnatune download finished"
+msgstr "Magnatune download finished"
+
+msgid "Main profile (MAIN)"
+msgstr "Main profile (MAIN)"
+
+msgid "Make playlist available offline"
+msgstr "Make playlist available offline"
+
+msgid "Malformed response"
+msgstr "Malformed response"
+
+msgid "Manual proxy configuration"
+msgstr "Manual proxy configuration"
+
+msgid "Manufacturer"
+msgstr "Manufacturer"
+
+msgid "Match every search term (AND)"
+msgstr "Match every search term (AND)"
+
+msgid "Match one or more search terms (OR)"
+msgstr "Match one or more search terms (OR)"
+
+msgid "Maximum bitrate"
+msgstr "Maximum bitrate"
+
+#, qt-format
+msgid "Medium (%1 fps)"
+msgstr "Medium (%1 fps)"
+
+msgid "Medium (25 fps)"
+msgstr "Medium (25 fps)"
+
+msgid "Medium (512x512)"
+msgstr "Medium (512x512)"
+
+msgid "Membership type"
+msgstr "Membership type"
+
+msgid "Minimum bitrate"
+msgstr "Minimum bitrate"
+
+msgid "Missing projectM presets"
+msgstr "Missing projectM presets"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Monitor the library for changes"
+msgstr "Monitor the library for changes"
+
+msgid "Months"
+msgstr "Months"
+
+msgid "Most played"
+msgstr "Most played"
+
+msgid "Mount point"
+msgstr "Mount point"
+
+msgid "Mount points"
+msgstr "Mount points"
+
+msgid "Move down"
+msgstr "Move down"
+
+msgid "Move to library..."
+msgstr "Move to library..."
+
+msgid "Move up"
+msgstr "Move up"
+
+msgid "&Music"
+msgstr "Music"
+
+msgid "Music (*.mp3 *.ogg *.flac *.mpc *.m4a *.aac *.wma *.mp4 *.spx *.wav)"
+msgstr "Music (*.mp3 *.ogg *.flac *.mpc *.m4a *.aac *.wma *.mp4 *.spx *.wav)"
+
+msgid "Music Library"
+msgstr "Music Library"
+
+msgid "Mute"
+msgstr "Mute"
+
+msgid "My Last.fm Library"
+msgstr "My Last.fm Library"
+
+msgid "My Last.fm Mix Radio"
+msgstr "My Last.fm Mix Radio"
+
+msgid "My Last.fm Neighborhood"
+msgstr "My Last.fm Neighbourhood"
+
+msgid "My Last.fm Recommended Radio"
+msgstr "My Last.fm Recommended Radio"
+
+msgid "My Mix Radio"
+msgstr "My Mix Radio"
+
+msgid "My Neighborhood"
+msgstr "My Neighbourhood"
+
+msgid "My Radio Station"
+msgstr "My Radio Station"
+
+msgid "My Recommendations"
+msgstr "My Recommendations"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Naming options"
+msgstr "Naming options"
+
+msgid "Narrow band (NB)"
+msgstr "Narrow band (NB)"
+
+msgid "Neighbors"
+msgstr "Neighbours"
+
+msgid "Network"
+msgstr "Network"
+
+msgid "Network Proxy"
+msgstr "Network Proxy"
+
+msgid "Never"
+msgstr "Never"
+
+msgid "Never played"
+msgstr "Never played"
+
+msgid "Never start playing"
+msgstr "Never start playing"
+
+msgid "New playlist"
+msgstr "New playlist"
+
+msgid "New smart playlist..."
+msgstr "New smart playlist..."
+
+msgid "New songs"
+msgstr "New songs"
+
+msgid "New tracks will be added automatically."
+msgstr "New tracks will be added automatically."
+
+msgid "Newest tracks"
+msgstr "Newest tracks"
+
+msgid "Next"
+msgstr "Next"
+
+msgid "Next track"
+msgstr "Next track"
+
+msgid "No analyzer"
+msgstr "No analyzer"
+
+msgid "No long blocks"
+msgstr "No long blocks"
+
+msgid ""
+"No matches found.  Clear the search box to show the whole playlist again."
+msgstr "No matches found.  Clear the search box to show the whole playlist again."
+
+msgid "No short blocks"
+msgstr "No short blocks"
+
+msgid "None"
+msgstr "None"
+
+msgid "None of the selected songs were suitable for copying to a device"
+msgstr "None of the selected songs were suitable for copying to a device"
+
+msgid "Normal block type"
+msgstr "Normal block type"
+
+msgid "Not available while using a dynamic playlist"
+msgstr "Not available while using a dynamic playlist"
+
+msgid "Not connected"
+msgstr "Not connected"
+
+msgid "Not enough content"
+msgstr "Not enough content"
+
+msgid "Not enough fans"
+msgstr "Not enough fans"
+
+msgid "Not enough members"
+msgstr "Not enough members"
+
+msgid "Not enough neighbors"
+msgstr "Not enough neighbours"
+
+msgid "Not installed"
+msgstr "Not installed"
+
+msgid "Not mounted - double click to mount"
+msgstr "Not mounted - double click to mount"
+
+msgid "Notification type"
+msgstr "Notification type"
+
+msgid "Notifications"
+msgstr "Notifications"
+
+msgid "Now Playing"
+msgstr "Now Playing"
+
+msgid "OSD Preview"
+msgstr "OSD Preview"
+
+msgid "Ogg Flac"
+msgstr "Ogg Flac"
+
+msgid "Ogg Speex"
+msgstr "Ogg Speex"
+
+msgid "Ogg Vorbis"
+msgstr "Ogg Vorbis"
+
+msgid "Only show the first"
+msgstr "Only show the first"
+
+#, qt-format
+msgid "Open %1 in browser"
+msgstr "Open %1 in browser"
+
+msgid "Open &audio CD..."
+msgstr "Open &audio CD..."
+
+msgid "Open device"
+msgstr "Open device"
+
+msgid "Open dir.xiph.org in browser"
+msgstr "Open dir.xiph.org in browser"
+
+msgid "Open in new playlist"
+msgstr "Open in new playlist"
+
+msgid "Open jamendo.com in browser"
+msgstr "Open jamendo.com in browser"
+
+msgid "Open magnatune.com in browser"
+msgstr "Open magnatune.com in browser"
+
+msgid "Open media..."
+msgstr "Open media..."
+
+msgid "Open somafm.com in browser"
+msgstr "Open somafm.com in browser"
+
+msgid "Open intergalacticfm.com in browser"
+msgstr "Open intergalacticfm.com in browser"
+
+msgid "Open..."
+msgstr "Open..."
+
+msgid "Operation failed"
+msgstr "Operation failed"
+
+msgid "Optimize for bitrate"
+msgstr "Optimize for bitrate"
+
+msgid "Optimize for quality"
+msgstr "Optimize for quality"
+
+msgid "Options..."
+msgstr "Options..."
+
+msgid "Organise Files"
+msgstr "Organise Files"
+
+msgid "Organise files..."
+msgstr "Organise files..."
+
+msgid "Organising files"
+msgstr "Organising files"
+
+msgid "Original tags"
+msgstr "Original tags"
+
+msgid "Other options"
+msgstr "Other options"
+
+msgid "Output device"
+msgstr "Output device"
+
+msgid "Output options"
+msgstr "Output options"
+
+msgid "Output plugin"
+msgstr "Output plugin"
+
+msgid "Overwrite existing files"
+msgstr "Overwrite existing files"
+
+msgid "Parsing Jamendo catalogue"
+msgstr "Parsing Jamendo catalogue"
+
+msgid "Party"
+msgstr "Party"
+
+msgid "Password"
+msgstr "Password"
+
+msgid "Password Protected"
+msgstr "Password Protected"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Pause playback"
+msgstr "Pause playback"
+
+msgid "Paused"
+msgstr "Paused"
+
+msgid "Plain sidebar"
+msgstr "Plain sidebar"
+
+msgid "Play"
+msgstr "Play"
+
+msgid "Play Artist or Tag"
+msgstr "Play Artist or Tag"
+
+msgid "Play artist radio..."
+msgstr "Play artist radio..."
+
+msgid "Play count"
+msgstr "Play count"
+
+msgid "Play custom radio..."
+msgstr "Play custom radio..."
+
+msgid "Play from my Library"
+msgstr "Play from my Library"
+
+msgid "Play if stopped, pause if playing"
+msgstr "Play if stopped, pause if playing"
+
+msgid "Play if there is nothing already playing"
+msgstr "Play if there is nothing already playing"
+
+msgid "Play last.fm artist radio"
+msgstr "Play last.fm artist radio"
+
+msgid "Play last.fm tag radio"
+msgstr "Play last.fm tag radio"
+
+msgid "Play tag radio..."
+msgstr "Play tag radio..."
+
+msgid "Play the <n>th track in the playlist"
+msgstr "Play the <n>th track in the playlist"
+
+msgid "Play/Pause"
+msgstr "Play/Pause"
+
+msgid "Playback"
+msgstr "Playback"
+
+msgid "Player name"
+msgstr "Player name"
+
+msgid "Player options"
+msgstr "Player options"
+
+msgid "&Playlist"
+msgstr "Playlist"
+
+msgid "Playlist finished"
+msgstr "Playlist finished"
+
+msgid "Playlist options"
+msgstr "Playlist options"
+
+msgid "Playlist search"
+msgstr "Playlist search"
+
+msgid "Playlist type"
+msgstr "Playlist type"
+
+msgid "Plugin status:"
+msgstr "Plugin status:"
+
+msgid "Pop"
+msgstr "Pop"
+
+msgid "Popup duration"
+msgstr "Popup duration"
+
+msgid "Port"
+msgstr "Port"
+
+msgid "Pre-amp"
+msgstr "Pre-amp"
+
+msgid "Preferences"
+msgstr "Preferences"
+
+msgid "Preferences..."
+msgstr "Preferences..."
+
+msgid "Preferred album art filenames (comma separated)"
+msgstr "Preferred album art filenames (comma separated)"
+
+msgid "Preferred audio format"
+msgstr "Preferred audio format"
+
+msgid "Preferred format"
+msgstr "Preferred format"
+
+msgid "Preset:"
+msgstr "Preset:"
+
+msgid "Press a button combination to use for"
+msgstr "Press a button combination to use for"
+
+msgid "Press a key"
+msgstr "Press a key"
+
+#, qt-format
+msgid "Press a key combination to use for %1..."
+msgstr "Press a key combination to use for %1..."
+
+msgid "Pretty OSD options"
+msgstr "Pretty OSD options"
+
+msgid "Preview"
+msgstr "Preview"
+
+msgid "Previous"
+msgstr "Previous"
+
+msgid "Previous track"
+msgstr "Previous track"
+
+msgid "Print out version information"
+msgstr "Print out version information"
+
+msgid "Profile"
+msgstr "Profile"
+
+msgid "Progress"
+msgstr "Progress"
+
+msgid "Push Wiiremote button"
+msgstr "Push Wiiremote button"
+
+msgid "Put songs in a random order"
+msgstr "Put songs in a random order"
+
+msgid "Quality"
+msgstr "Quality"
+
+msgid "Querying device..."
+msgstr "Querying device..."
+
+msgid "Queue Manager"
+msgstr "Queue Manager"
+
+msgid "Queue selected tracks"
+msgstr "Queue selected tracks"
+
+msgid "Queue track"
+msgstr "Queue track"
+
+msgid "Radio (equal loudness for all tracks)"
+msgstr "Radio (equal loudness for all tracks)"
+
+msgid "Rain"
+msgstr "Rain"
+
+msgid "Random visualization"
+msgstr "Random visualisation"
+
+msgid "Rate the current song 0 stars"
+msgstr "Rate the current song 0 stars"
+
+msgid "Rate the current song 1 star"
+msgstr "Rate the current song 1 star"
+
+msgid "Rate the current song 2 stars"
+msgstr "Rate the current song 2 stars"
+
+msgid "Rate the current song 3 stars"
+msgstr "Rate the current song 3 stars"
+
+msgid "Rate the current song 4 stars"
+msgstr "Rate the current song 4 stars"
+
+msgid "Rate the current song 5 stars"
+msgstr "Rate the current song 5 stars"
+
+msgid "Rating"
+msgstr "Rating"
+
+msgid "Really cancel?"
+msgstr "Really cancel?"
+
+msgid "Refresh catalogue"
+msgstr "Refresh catalogue"
+
+msgid "Refresh channels"
+msgstr "Refresh channels"
+
+msgid "Refresh friends list"
+msgstr "Refresh friends list"
+
+msgid "Refresh station list"
+msgstr "Refresh station list"
+
+msgid "Refresh streams"
+msgstr "Refresh streams"
+
+msgid "Reggae"
+msgstr "Reggae"
+
+msgid "Remember Wii remote swing"
+msgstr "Remember Wii remote swing"
+
+msgid "Remember from last time"
+msgstr "Remember from last time"
+
+msgid "Remote Control"
+msgstr "Remote Control"
+
+msgid "Remove"
+msgstr "Remove"
+
+msgid "Remove action"
+msgstr "Remove action"
+
+msgid "Remove folder"
+msgstr "Remove folder"
+
+msgid "Remove from playlist"
+msgstr "Remove from playlist"
+
+msgid "Remove playlist"
+msgstr "Remove playlist"
+
+msgid "Rename playlist"
+msgstr "Rename playlist"
+
+msgid "Rename playlist..."
+msgstr "Rename playlist..."
+
+msgid "Renumber tracks in this order..."
+msgstr "Renumber tracks in this order..."
+
+msgid "Repeat"
+msgstr "Repeat"
+
+msgid "Repeat album"
+msgstr "Repeat album"
+
+msgid "&Repeat mode"
+msgstr "Repeat mode"
+
+msgid "Repeat playlist"
+msgstr "Repeat playlist"
+
+msgid "Repeat track"
+msgstr "Repeat track"
+
+msgid "Replace and play now"
+msgstr "Replace and play now"
+
+msgid "Replace current playlist"
+msgstr "Replace current playlist"
+
+msgid "Replace the playlist"
+msgstr "Replace the playlist"
+
+msgid "Replaces spaces with underscores"
+msgstr "Replaces spaces with underscores"
+
+msgid "Replay Gain"
+msgstr "Replay Gain"
+
+msgid "Replay Gain mode"
+msgstr "Replay Gain mode"
+
+msgid "Repopulate"
+msgstr "Repopulate"
+
+msgid "Reset"
+msgstr "Reset"
+
+msgid "Reset play counts"
+msgstr "Reset play counts"
+
+msgid "Restrict to ASCII characters"
+msgstr "Restrict to ASCII characters"
+
+msgid "Rock"
+msgstr "Rock"
+
+msgid "SOCKS proxy"
+msgstr "SOCKS proxy"
+
+msgid "Safely remove device"
+msgstr "Safely remove device"
+
+msgid "Safely remove the device after copying"
+msgstr "Safely remove the device after copying"
+
+msgid "Sample rate"
+msgstr "Sample rate"
+
+msgid "Samplerate"
+msgstr "Samplerate"
+
+msgid "Save album cover"
+msgstr "Save album cover"
+
+msgid "Save cover to disk..."
+msgstr "Save cover to disk..."
+
+msgid "Save image"
+msgstr "Save image"
+
+msgid "Save playlist"
+msgstr "Save playlist"
+
+msgid "Save playlist..."
+msgstr "Save playlist..."
+
+msgid "Save preset"
+msgstr "Save preset"
+
+msgid "Save this stream in the Internet tab"
+msgstr "Save this stream in the Internet tab"
+
+msgid "Saving tracks"
+msgstr "Saving tracks"
+
+msgid "Scalable sampling rate profile (SSR)"
+msgstr "Scalable sampling rate profile (SSR)"
+
+msgid "Score"
+msgstr "Score"
+
+msgid "Scrobble tracks that I listen to"
+msgstr "Scrobble tracks that I listen to"
+
+msgid "Search"
+msgstr "Search"
+
+msgid "Search Grooveshark"
+msgstr "Search Grooveshark"
+
+msgid "Search Grooveshark (opens a new tab)"
+msgstr "Search Grooveshark (opens a new tab)"
+
+msgid "Search Icecast stations"
+msgstr "Search Icecast stations"
+
+msgid "Search Jamendo"
+msgstr "Search Jamendo"
+
+msgid "Search Magnatune"
+msgstr "Search Magnatune"
+
+msgid "Search Spotify"
+msgstr "Search Spotify"
+
+msgid "Search Spotify (opens a new tab)"
+msgstr "Search Spotify (opens a new tab)"
+
+msgid "Search Spotify (opens a new tab)..."
+msgstr "Search Spotify (opens a new tab)..."
+
+msgid "Search for album covers..."
+msgstr "Search for album covers..."
+
+msgid "Search mode"
+msgstr "Search mode"
+
+msgid "Search options"
+msgstr "Search options"
+
+msgid "Search terms"
+msgstr "Search terms"
+
+msgid "Second level"
+msgstr "Second level"
+
+msgid "Seek backward"
+msgstr "Seek backward"
+
+msgid "Seek forward"
+msgstr "Seek forward"
+
+msgid "Seek the currently playing track by a relative amount"
+msgstr "Seek the currently playing track by a relative amount"
+
+msgid "Seek the currently playing track to an absolute position"
+msgstr "Seek the currently playing track to an absolute position"
+
+msgid "Select All"
+msgstr "Select All"
+
+msgid "Select None"
+msgstr "Select None"
+
+msgid "Select best possible match"
+msgstr "Select best possible match"
+
+msgid "Select visualizations"
+msgstr "Select visualisations"
+
+msgid "Select visualizations..."
+msgstr "Select visualisations..."
+
+msgid "Serial number"
+msgstr "Serial number"
+
+msgid "Service offline"
+msgstr "Service offline"
+
+#, qt-format
+msgid "Set %1 to \"%2\"..."
+msgstr "Set %1 to \"%2\"..."
+
+msgid "Set the volume to <value> percent"
+msgstr "Set the volume to <value> percent"
+
+msgid "Set value for all selected tracks..."
+msgstr "Set value for all selected tracks..."
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Shortcut"
+msgstr "Shortcut"
+
+#, qt-format
+msgid "Shortcut for %1"
+msgstr "Shortcut for %1"
+
+#, qt-format
+msgid "Shortcut for %1 already exists"
+msgstr "Shortcut for %1 already exists"
+
+msgid "Show"
+msgstr "Show"
+
+msgid "Show Global Search Popup"
+msgstr "Show Global Search Popup"
+
+msgid "Show OSD"
+msgstr "Show OSD"
+
+msgid "Show a glowing animation on the current track"
+msgstr "Show a glowing animation on the current track"
+
+msgid "Show a native desktop notification"
+msgstr "Show a native desktop notification"
+
+msgid "Show a notification when I change the repeat/shuffle mode"
+msgstr "Show a notification when I change the repeat/shuffle mode"
+
+msgid "Show a notification when I change the volume"
+msgstr "Show a notification when I change the volume"
+
+msgid "Show a popup from the system tray"
+msgstr "Show a popup from the system tray"
+
+msgid "Show a pretty OSD"
+msgstr "Show a pretty OSD"
+
+msgid "Show above status bar"
+msgstr "Show above status bar"
+
+msgid "Show all songs"
+msgstr "Show all songs"
+
+msgid "Show all the songs"
+msgstr "Show all the songs"
+
+msgid "Show cover art in library"
+msgstr "Show cover art in library"
+
+msgid "Show dividers"
+msgstr "Show dividers"
+
+msgid "Show fullsize..."
+msgstr "Show fullsize..."
+
+msgid "Show in file browser..."
+msgstr "Show in file browser..."
+
+msgid "Show in various artists"
+msgstr "Show in various artists"
+
+msgid "Show only duplicates"
+msgstr "Show only duplicates"
+
+msgid "Show only untagged"
+msgstr "Show only untagged"
+
+#, qt-format
+msgid "Show results from %1"
+msgstr "Show results from %1"
+
+msgid "Show the \"love\" and \"ban\" buttons"
+msgstr "Show the \"love\" and \"ban\" buttons"
+
+msgid "Show the scrobble button in the main window"
+msgstr "Show the scrobble button in the main window"
+
+msgid "Show tray icon"
+msgstr "Show tray icon"
+
+msgid "Show/Hide"
+msgstr "Show/Hide"
+
+msgid "Shuffle"
+msgstr "Shuffle"
+
+msgid "Shuffle all"
+msgstr "Shuffle all"
+
+msgid "Shuffle by album"
+msgstr "Shuffle by album"
+
+msgid "&Shuffle mode"
+msgstr "Shuffle mode"
+
+msgid "Shuffle playlist"
+msgstr "Shuffle playlist"
+
+msgid "Sign out"
+msgstr "Sign out"
+
+msgid "Signing in..."
+msgstr "Signing in..."
+
+msgid "Similar artists"
+msgstr "Similar artists"
+
+msgid "Ska"
+msgstr "Ska"
+
+msgid "Skip backwards in playlist"
+msgstr "Skip backwards in playlist"
+
+msgid "Skip count"
+msgstr "Skip count"
+
+msgid "Skip forwards in playlist"
+msgstr "Skip forwards in playlist"
+
+msgid "Small album cover"
+msgstr "Small album cover"
+
+msgid "Small sidebar"
+msgstr "Small sidebar"
+
+msgid "Smart playlist"
+msgstr "Smart playlist"
+
+msgid "Smart playlists"
+msgstr "Smart playlists"
+
+msgid "Soft"
+msgstr "Soft"
+
+msgid "Soft Rock"
+msgstr "Soft Rock"
+
+msgid "Song Information"
+msgstr "Song Information"
+
+msgid "Song info"
+msgstr "Song info"
+
+msgid "Sonogram"
+msgstr "Sonogram"
+
+msgid "Sorry"
+msgstr "Sorry"
+
+msgid "Sort by genre (alphabetically)"
+msgstr "Sort by genre (alphabetically)"
+
+msgid "Sort by genre (by popularity)"
+msgstr "Sort by genre (by popularity)"
+
+msgid "Sort by station name"
+msgstr "Sort by station name"
+
+msgid "Sort songs by"
+msgstr "Sort songs by"
+
+msgid "Sorting"
+msgstr "Sorting"
+
+msgid "Speex"
+msgstr "Speex"
+
+msgid "Spotify"
+msgstr "Spotify"
+
+msgid "Spotify login error"
+msgstr "Spotify login error"
+
+msgid "Spotify plugin"
+msgstr "Spotify plugin"
+
+msgid "Spotify plugin not installed"
+msgstr "Spotify plugin not installed"
+
+msgid "Standard"
+msgstr "Standard"
+
+msgid "Starred"
+msgstr "Starred"
+
+msgid "Start the playlist currently playing"
+msgstr "Start the playlist currently playing"
+
+msgid "Start transcoding"
+msgstr "Start transcoding"
+
+msgid "Start typing in the search box above to find music on Grooveshark."
+msgstr "Start typing in the search box above to find music on Grooveshark."
+
+msgid "Start typing in the search box above to find music on Spotify."
+msgstr "Start typing in the search box above to find music on Spotify."
+
+#, qt-format
+msgid "Starting %1"
+msgstr "Starting %1"
+
+msgid "Starting..."
+msgstr "Starting..."
+
+msgid "Stop"
+msgstr "Stop"
+
+msgid "Stop after"
+msgstr "Stop after"
+
+msgid "Stop after this track"
+msgstr "Stop after this track"
+
+msgid "Stop playback"
+msgstr "Stop playback"
+
+msgid "Stop playing after current track"
+msgstr "Stop playing after current track"
+
+msgid "Stopped"
+msgstr "Stopped"
+
+msgid "Stream"
+msgstr "Stream"
+
+msgid "Streaming membership"
+msgstr "Streaming membership"
+
+#, qt-format
+msgid "Successfully written %1"
+msgstr "Successfully written %1"
+
+msgid "Suggested tags"
+msgstr "Suggested tags"
+
+msgid "Summary"
+msgstr "Summary"
+
+#, qt-format
+msgid "Super high (%1 fps)"
+msgstr "Super high (%1 fps)"
+
+msgid "Super high (60 fps)"
+msgstr "Super high (60 fps)"
+
+msgid "Supported formats"
+msgstr "Supported formats"
+
+msgid "Switch provider"
+msgstr "Switch provider"
+
+msgid "Syncing Spotify inbox"
+msgstr "Syncing Spotify inbox"
+
+msgid "Syncing Spotify playlist"
+msgstr "Syncing Spotify playlist"
+
+msgid "Syncing Spotify starred tracks"
+msgstr "Syncing Spotify starred tracks"
+
+msgid "Tabs on top"
+msgstr "Tabs on top"
+
+msgid "Tag"
+msgstr "Tag"
+
+msgid "Tag fetcher"
+msgstr "Tag fetcher"
+
+msgid "Tag radio"
+msgstr "Tag radio"
+
+msgid "Target bitrate"
+msgstr "Target bitrate"
+
+msgid "Techno"
+msgstr "Techno"
+
+msgid "Text options"
+msgstr "Text options"
+
+msgid "Thanks to"
+msgstr "Thanks to"
+
+#, qt-format
+msgid "The \"%1\" command could not be started."
+msgstr "The \"%1\" command could not be started."
+
+#, qt-format
+msgid "The directory %1 is not valid"
+msgstr "The directory %1 is not valid"
+
+#, qt-format
+msgid "The playlist '%1' was empty or could not be loaded."
+msgstr "The playlist '%1' was empty or could not be loaded."
+
+msgid "The second value must be greater than the first one!"
+msgstr "The second value must be greater than the first one!"
+
+msgid "The site you requested does not exist!"
+msgstr "The site you requested does not exist!"
+
+msgid "The site you requested is not an image!"
+msgstr "The site you requested is not an image!"
+
+msgid ""
+"The version of Clementine you've just updated to requires a full library "
+"rescan because of the new features listed below:"
+msgstr "The version of Clementine you've just updated to requires a full library rescan because of the new features listed below:"
+
+msgid "There was a problem fetching the metadata from Magnatune"
+msgstr "There was a problem fetching the metadata from Magnatune"
+
+msgid ""
+"There were problems copying some songs.  The following files could not be "
+"copied:"
+msgstr "There were problems copying some songs.  The following files could not be copied:"
+
+msgid ""
+"There were problems deleting some songs.  The following files could not be "
+"deleted:"
+msgstr "There were problems deleting some songs.  The following files could not be deleted:"
+
+msgid ""
+"These files will be deleted from disk, are you sure you want to continue?"
+msgstr "These files will be deleted from disk, are you sure you want to continue?"
+
+msgid ""
+"These files will be deleted from the device, are you sure you want to "
+"continue?"
+msgstr "These files will be deleted from the device, are you sure you want to continue?"
+
+msgid "These folders will be scanned for music to make up your library"
+msgstr "These folders will be scanned for music to make up your library"
+
+msgid ""
+"These settings are used in the \"Transcode Music\" dialog, and when "
+"converting music before copying it to a device."
+msgstr "These settings are used in the \"Transcode Music\" dialog, and when converting music before copying it to a device."
+
+msgid "Third level"
+msgstr "Third level"
+
+msgid ""
+"This action will create a database which could be as big as 150 MB.\n"
+"Do you want to continue anyway?"
+msgstr "This action will create a database which could be as big as 150 MB.\nDo you want to continue anyway?"
+
+msgid "This album is not available in the requested format"
+msgstr "This album is not available in the requested format"
+
+msgid ""
+"This device must be connected and opened before Clementine can see what file"
+" formats it supports."
+msgstr "This device must be connected and opened before Clementine can see what file formats it supports."
+
+msgid "This device supports the following file formats:"
+msgstr "This device supports the following file formats:"
+
+msgid "This device will not work properly"
+msgstr "This device will not work properly"
+
+msgid ""
+"This is an MTP device, but you compiled Clementine without libmtp support."
+msgstr "This is an MTP device, but you compiled Clementine without libmtp support."
+
+msgid "This is an iPod, but you compiled Clementine without libgpod support."
+msgstr "This is an iPod, but you compiled Clementine without libgpod support."
+
+msgid ""
+"This is the first time you have connected this device.  Clementine will now "
+"scan the device to find music files - this may take some time."
+msgstr "This is the first time you have connected this device.  Clementine will now scan the device to find music files - this may take some time."
+
+msgid ""
+"This playlist will be removed; the action can't be undone. Are you sure you "
+"want to continue?"
+msgstr "This playlist will be removed; the action can't be undone. Are you sure you want to continue?"
+
+msgid "This stream is for paid subscribers only"
+msgstr "This stream is for paid subscribers only"
+
+#, qt-format
+msgid "This type of device is not supported: %1"
+msgstr "This type of device is not supported: %1"
+
+msgid "Timeout"
+msgstr "Timeout"
+
+msgid "Timezone"
+msgstr "Timezone"
+
+msgid "Title"
+msgstr "Title"
+
+msgid "Today"
+msgstr "Today"
+
+msgid "Toggle Pretty OSD"
+msgstr "Toggle Pretty OSD"
+
+msgid "Toggle fullscreen"
+msgstr "Toggle fullscreen"
+
+msgid "Toggle queue status"
+msgstr "Toggle queue status"
+
+msgid "Toggle scrobbling"
+msgstr "Toggle scrobbling"
+
+msgid "Toggle visibility for the pretty on-screen-display"
+msgstr "Toggle visibility for the pretty on-screen-display"
+
+msgid "Total bytes transferred"
+msgstr "Total bytes transferred"
+
+msgid "Total network requests made"
+msgstr "Total network requests made"
+
+msgid "Track"
+msgstr "Track"
+
+msgid "Transcode Music"
+msgstr "Transcode Music"
+
+msgid "Transcoder Log"
+msgstr "Transcoder Log"
+
+msgid "Transcoding"
+msgstr "Transcoding"
+
+#, qt-format
+msgid "Transcoding %1 files using %2 threads"
+msgstr "Transcoding %1 files using %2 threads"
+
+msgid "Transcoding options"
+msgstr "Transcoding options"
+
+msgid "TrueAudio"
+msgstr "TrueAudio"
+
+msgid "Turbine"
+msgstr "Turbine"
+
+msgid "Turn off"
+msgstr "Turn off"
+
+msgid "URI"
+msgstr "URI"
+
+msgid "URL(s)"
+msgstr "URL(s)"
+
+msgid "Ultra wide band (UWB)"
+msgstr "Ultra wide band (UWB)"
+
+#, qt-format
+msgid "Unable to download %1 (%2)"
+msgstr "Unable to download %1 (%2)"
+
+msgid "Unknown"
+msgstr "Unknown"
+
+msgid "Unknown error"
+msgstr "Unknown error"
+
+msgid "Unset cover"
+msgstr "Unset cover"
+
+msgid "Update changed library folders"
+msgstr "Update changed library folders"
+
+msgid "Update the library when Clementine starts"
+msgstr "Update the library when Clementine starts"
+
+#, qt-format
+msgid "Updating %1"
+msgstr "Updating %1"
+
+#, qt-format
+msgid "Updating %1%..."
+msgstr "Updating %1%..."
+
+msgid "Updating library"
+msgstr "Updating library"
+
+msgid "Usage"
+msgstr "Usage"
+
+msgid "Use Gnome's shortcut keys"
+msgstr "Use Gnome's shortcut keys"
+
+msgid "Use Replay Gain metadata if it is available"
+msgstr "Use Replay Gain metadata if it is available"
+
+msgid "Use Wii Remote"
+msgstr "Use Wii Remote"
+
+msgid "Use a custom message for notifications"
+msgstr "Use a custom message for notifications"
+
+msgid "Use authentication"
+msgstr "Use authentication"
+
+msgid "Use bitrate management engine"
+msgstr "Use bitrate management engine"
+
+msgid "Use dynamic mode"
+msgstr "Use dynamic mode"
+
+msgid "Use notifications to report Wii Remote status"
+msgstr "Use notifications to report Wii Remote status"
+
+msgid "Use temporal noise shaping"
+msgstr "Use temporal noise shaping"
+
+msgid "Use the system default"
+msgstr "Use the system default"
+
+msgid "Use the system proxy settings"
+msgstr "Use the system proxy settings"
+
+msgid "Used"
+msgstr "Used"
+
+#, qt-format
+msgid "User %1 doesn't have a Grooveshark Anywhere account"
+msgstr "User %1 doesn't have a Grooveshark Anywhere account"
+
+msgid "Username"
+msgstr "Username"
+
+msgid "Using the menu to add a song will..."
+msgstr "Using the menu to add a song will..."
+
+msgid "VBR MP3"
+msgstr "VBR MP3"
+
+msgid "Variable bit rate"
+msgstr "Variable bit rate"
+
+msgid "Various Artists"
+msgstr "Various Artists"
+
+msgid "Various artists"
+msgstr "Various artists"
+
+#, qt-format
+msgid "Version %1"
+msgstr "Version %1"
+
+msgid "View"
+msgstr "View"
+
+msgid "Visualization mode"
+msgstr "Visualisation mode"
+
+msgid "Visualizations"
+msgstr "Visualisations"
+
+msgid "Visualizations Settings"
+msgstr "Visualisations Settings"
+
+msgid "Voice activity detection"
+msgstr "Voice activity detection"
+
+#, qt-format
+msgid "Volume %1%"
+msgstr "Volume %1%"
+
+msgid "Volume name"
+msgstr "Volume name"
+
+msgid "Vorbis"
+msgstr "Vorbis"
+
+msgid "WAV"
+msgstr "WAV"
+
+msgid "WMA"
+msgstr "WMA"
+
+msgid "Wav"
+msgstr "Wav"
+
+msgid "Weeks"
+msgstr "Weeks"
+
+msgid "When Clementine starts"
+msgstr "When Clementine starts"
+
+msgid ""
+"When looking for album art Clementine will first look for picture files that contain one of these words.\n"
+"If there are no matches then it will use the largest image in the directory."
+msgstr "When looking for album art Clementine will first look for picture files that contain one of these words.\nIf there are no matches then it will use the largest image in the directory."
+
+msgid "WiFi MAC Address"
+msgstr "WiFi MAC Address"
+
+msgid "Wide band (WB)"
+msgstr "Wide band (WB)"
+
+#, qt-format
+msgid "Wii Remote %1: actived"
+msgstr "Wii Remote %1: actived"
+
+#, qt-format
+msgid "Wii Remote %1: connected"
+msgstr "Wii Remote %1: connected"
+
+#, qt-format
+msgid "Wii Remote %1: critical battery (%2%) "
+msgstr "Wii Remote %1: critical battery (%2%) "
+
+#, qt-format
+msgid "Wii Remote %1: disactived"
+msgstr "Wii Remote %1: deactivated"
+
+#, qt-format
+msgid "Wii Remote %1: disconnected"
+msgstr "Wii Remote %1: disconnected"
+
+#, qt-format
+msgid "Wii Remote %1: low battery (%2%)"
+msgstr "Wii Remote %1: low battery (%2%)"
+
+msgid "Wiimotedev"
+msgstr "Wiimotedev"
+
+msgid "Windows Media 128k (Premium only)"
+msgstr "Windows Media 128k (Premium only)"
+
+msgid "Windows Media 40k"
+msgstr "Windows Media 40k"
+
+msgid "Windows Media 64k (Premium only)"
+msgstr "Windows Media 64k (Premium only)"
+
+msgid "Windows Media audio"
+msgstr "Windows Media audio"
+
+msgid "Would you like to run a full rescan right now?"
+msgstr "Would you like to run a full rescan right now?"
+
+msgid "Year"
+msgstr "Year"
+
+msgid "Year - Album"
+msgstr "Year - Album"
+
+msgid "Years"
+msgstr "Years"
+
+msgid "Yesterday"
+msgstr "Yesterday"
+
+msgid "You are about to download the following albums"
+msgstr "You are about to download the following albums"
+
+msgid "You are not signed in."
+msgstr "You are not signed in."
+
+#, qt-format
+msgid "You are signed in as %1."
+msgstr "You are signed in as %1."
+
+msgid "You are signed in."
+msgstr "You are signed in."
+
+msgid "You can change the way the songs in the library are organised."
+msgstr "You can change the way the songs in the library are organised."
+
+msgid ""
+"You can listen for free without an account, but Premium members can listen "
+"to higher quality streams without advertisements."
+msgstr "You can listen for free without an account, but Premium members can listen to higher quality streams without advertisements."
+
+msgid ""
+"You can listen to Magnatune songs for free without an account.  Purchasing a"
+" membership removes the messages at the end of each track."
+msgstr "You can listen to Magnatune songs for free without an account.  Purchasing a membership removes the messages at the end of each track."
+
+msgid "You can listen to background streams at the same time as other music."
+msgstr "You can listen to background streams at the same time as other music."
+
+msgid ""
+"You can scrobble tracks for free, but only <span style=\" font-"
+"weight:600;\">paid subscribers</span> can stream Last.fm radio from "
+"Clementine."
+msgstr "You can scrobble tracks for free, but only <span style=\" font-weight:600;\">paid subscribers</span> can stream Last.fm radio from Clementine."
+
+msgid ""
+"You can use your Wii Remote as a remote control for Clementine.  <a "
+"href=\"http://www.clementine-player.org/wiimote\">See the page on the "
+"Clementine wiki</a> for more information.\n"
+msgstr "You can use your Wii Remote as a remote control for Clementine.  <a href=\"http://www.clementine-player.org/wiimote\">See the page on the Clementine wiki</a> for more information.\n"
+
+msgid "You do not have a Grooveshark Anywhere account."
+msgstr "You do not have a Grooveshark Anywhere account."
+
+msgid "You do not have a Spotify Premium account."
+msgstr "You do not have a Spotify Premium account."
+
+msgid ""
+"You have selected a Premium-only audio type but do not have any account "
+"details entered"
+msgstr "You have selected a Premium-only audio type but do not have any account details entered"
+
+msgid "You have selected an invalid audio type setting"
+msgstr "You have selected an invalid audio type setting"
+
+msgid "You love this track"
+msgstr "You love this track"
+
+msgid ""
+"You need to launch System Preferences and turn on \"<span style=\" font-"
+"style:italic;\">Enable access for assistive devices</span>\" to use global "
+"shortcuts in Clementine."
+msgstr "You need to launch System Preferences and turn on \"<span style=\" font-style:italic;\">Enable access for assistive devices</span>\" to use global shortcuts in Clementine."
+
+msgid "You will need to restart Clementine if you change the language."
+msgstr "You will need to restart Clementine if you change the language."
+
+msgid ""
+"You will not be able to play Last.fm radio stations as you are not a Last.fm"
+" subscriber."
+msgstr "You will not be able to play Last.fm radio stations as you are not a Last.fm subscriber."
+
+#, qt-format
+msgid "You're logged in as <b>%1</b>"
+msgstr "You're logged in as <b>%1</b>"
+
+msgid "Your Google credentials were incorrect"
+msgstr "Your Google credentials were incorrect"
+
+msgid "Your Last.fm credentials were incorrect"
+msgstr "Your Last.fm credentials were incorrect"
+
+msgid "Your Magnatune credentials were incorrect"
+msgstr "Your Magnatune credentials were incorrect"
+
+msgid ""
+"Your gstreamer installation is missing the 'ofa' plugin.  This is required "
+"for automatic tag fetching.  Try installing the 'gstreamer-plugins-bad' "
+"package."
+msgstr "Your gstreamer installation is missing the 'ofa' plugin.  This is required for automatic tag fetching.  Try installing the 'gstreamer-plugins-bad' package."
+
+msgid "Your library is empty!"
+msgstr "Your library is empty!"
+
+msgid "Your radio streams"
+msgstr "Your radio streams"
+
+#, qt-format
+msgid "Your scrobbles: %1"
+msgstr "Your scrobbles: %1"
+
+msgid "Your username or password was incorrect."
+msgstr "Your username or password was incorrect."
+
+msgid "Z-A"
+msgstr "Z-A"
+
+msgid "Zero"
+msgstr "Zero"
+
+#, c-format
+msgid "add %n songs"
+msgstr "add %n songs"
+
+msgid "after"
+msgstr "after"
+
+msgid "ago"
+msgstr "ago"
+
+msgid "and"
+msgstr "and"
+
+msgid "automatic"
+msgstr "automatic"
+
+msgid "before"
+msgstr "before"
+
+msgid "between"
+msgstr "between"
+
+msgid "biggest first"
+msgstr "biggest first"
+
+msgid "bpm"
+msgstr "bpm"
+
+msgid "contains"
+msgstr "contains"
+
+msgid "disabled"
+msgstr "disabled"
+
+#, qt-format
+msgid "disc %1"
+msgstr "disc %1"
+
+msgid "does not contain"
+msgstr "does not contain"
+
+msgid "ends with"
+msgstr "ends with"
+
+msgid "equals"
+msgstr "equals"
+
+msgid "greater than"
+msgstr "greater than"
+
+msgid "in the last"
+msgstr "in the last"
+
+msgid "kbps"
+msgstr "kbps"
+
+msgid "less than"
+msgstr "less than"
+
+msgid "longest first"
+msgstr "longest first"
+
+msgid "move songs"
+msgstr "move songs"
+
+msgid "newest first"
+msgstr "newest first"
+
+msgid "not equals"
+msgstr "not equals"
+
+msgid "not in the last"
+msgstr "not in the last"
+
+msgid "not on"
+msgstr "not on"
+
+msgid "oldest first"
+msgstr "oldest first"
+
+msgid "on"
+msgstr "on"
+
+msgid "options"
+msgstr "options"
+
+msgid "press enter"
+msgstr "press enter"
+
+#, c-format
+msgid "remove %n songs"
+msgstr "remove %n songs"
+
+msgid "shortest first"
+msgstr "shortest first"
+
+msgid "smallest first"
+msgstr "smallest first"
+
+msgid "starts with"
+msgstr "starts with"
+
+msgid "stop"
+msgstr "stop"
+
+#, qt-format
+msgid "track %1"
+msgstr "track %1"
